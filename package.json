@@ -1,0 +1,33 @@
+{
+  "name": "spring-coder",
+  "version": "1.0.0",
+  "description": "spring-coder - AI coding tools skills installer",
+  "main": "dist/index.js",
+  "bin": {
+    "spring-coder": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ym9zep/spring-coder.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ym9zep/spring-coder/issues"
+  },
+  "homepage": "https://github.com/ym9zep/spring-coder#readme",
+  "dependencies": {
+    "@inquirer/prompts": "^7.6.1",
+    "commander": "^15.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "typescript": "^6.0.3"
+  }
+}
